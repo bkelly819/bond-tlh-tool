@@ -1,0 +1,21 @@
+cusip,issuer,sector,rating,coupon,maturity,price
+U01,US Treasury,Treasury,AAA,2.75,2028-02-15,97.20
+U02,US Treasury,Treasury,AAA,4.00,2032-02-15,99.10
+U03,US Treasury,Treasury,AAA,3.50,2030-01-31,98.40
+U04,US Treasury,Treasury,AAA,4.125,2027-10-31,100.30
+U05,State of Connecticut GO,Muni,AA-,4.00,2036-06-15,97.80
+U06,Massachusetts GO,Muni,AA+,5.00,2035-11-01,108.40
+U07,State of Maryland GO,Muni,AAA,3.00,2033-03-15,94.60
+U08,NJ Economic Development Auth Rev,Muni,A,4.00,2034-06-15,97.10
+U09,Delaware River Port Auth Rev,Muni,A+,4.00,2033-01-01,98.60
+U10,New York State Thruway Rev,Muni,A+,4.00,2035-01-01,97.30
+U11,Amazon,Corporate,AA,3.15,2027-08-22,98.90
+U12,Wells Fargo,Corporate,BBB+,4.15,2033-01-24,95.80
+U13,Citigroup,Corporate,BBB+,3.98,2032-03-20,96.10
+U14,AT&T,Corporate,BBB,2.25,2032-02-01,85.40
+U15,Comcast,Corporate,A-,2.65,2031-02-01,89.90
+U16,Alphabet,Corporate,AA+,1.10,2028-08-15,93.20
+U17,Morgan Stanley,Corporate,A-,2.24,2031-07-21,87.20
+U18,Pfizer,Corporate,A,4.75,2033-05-19,101.40
+U19,US Treasury,Treasury,AAA,1.875,2032-02-15,88.90
+U20,Philadelphia Water Rev,Muni,A+,5.00,2030-10-01,105.10

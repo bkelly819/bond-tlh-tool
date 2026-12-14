@@ -1,0 +1,7 @@
+dimension,category,target
+maturity_bucket,0-3 yrs,0.40
+maturity_bucket,3-7 yrs,0.40
+maturity_bucket,7+ yrs,0.20
+sector,Treasury,0.30
+sector,Muni,0.40
+sector,Corporate,0.30
